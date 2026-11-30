@@ -1,0 +1,39 @@
+# AS-IT SINE
+
+> Software engineering company building high-velocity websites, mobile apps, scalable SaaS platforms, and autonomous AI agents.
+
+## Company Overview
+- **Name**: AS-IT SINE (AS-IT SINE Software Technologies)
+- **Website**: https://asitsine.com
+- **Location**: Pune, India • Global Remote
+- **Email**: contact@asitsine.com
+- **Phone**: +916394066626
+
+## Core Services
+- **Websites & Web Platforms** (https://asitsine.com/services#websites): Next.js & React 19 web applications, technical SEO, Core Web Vitals optimization, and custom design systems.
+- **Mobile Applications** (https://asitsine.com/services#mobile): Native & cross-platform iOS and Android apps (React Native, Flutter) with offline resilience and real-time sync.
+- **SaaS Engineering** (https://asitsine.com/services#saas): Multi-tenant cloud architectures, subscription billing (Stripe), role-based access, and analytics dashboards.
+- **Autonomous AI Agents** (https://asitsine.com/services#ai-agents): Production LLM agents, RAG knowledge bases, tool-calling pipelines, and multi-agent workflow automation.
+
+## Newly Launched Product: AS-IT SINE HotelOS
+- **Product Page**: https://asitsine.com/hotel-os
+- **Property Onboarding**: https://asitsine.com/hotel/onboarding
+- **Summary**: 24/7 WhatsApp AI Concierge & Direct Booking Engine for Hotels.
+- **Key Capabilities**:
+  - Trained strictly on each hotel's isolated data vault (tariffs, policies, menus) with zero outside noise.
+  - 24/7 commission-free direct room bookings with Real-Time Inventory Lock and direct payouts to the hotel's own Razorpay, Cashfree, or Stripe account.
+  - In-room QR food ordering with automatic room number detection and live Kitchen Display Board (`New -> Preparing -> Delivered`).
+  - 10-second digital pre-check-in & KYC via WhatsApp with built-in OCR.
+  - Instant front-desk human takeover ("Take Over Chat") and automated post-stay review routing (4–5 star public review links; 1–3 star private manager alerts).
+  - Optional PMS & OTA sync (eZee, STAAH, AxisRooms, Cloudbeds for Goibibo, MakeMyTrip, Booking.com) and automated Indian GST calculation (12%/18% room tariff, 5% F&B).
+
+## Official Pages
+- [Home](https://asitsine.com/)
+- [Services](https://asitsine.com/services)
+- [AS-IT SINE HotelOS](https://asitsine.com/hotel-os)
+- [Hotel Onboarding](https://asitsine.com/hotel/onboarding)
+- [About](https://asitsine.com/about)
+- [Teams](https://asitsine.com/teams)
+- [Contact](https://asitsine.com/contact)
+- [Privacy Policy](https://asitsine.com/privacy-policy)
+- [Sitemap](https://asitsine.com/sitemap.xml)

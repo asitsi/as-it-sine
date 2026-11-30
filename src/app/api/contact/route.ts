@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const BACKEND_BASE_URL = process.env.CONTACT_API_BASE_URL || "http://localhost:4000";
+const BACKEND_BASE_URL = process.env.CONTACT_API_BASE_URL;
 
 const ALLOWED_PROJECT_TYPES = new Set([
   "Website / Web Platform",
