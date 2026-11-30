@@ -10,21 +10,76 @@ const PROJECT_TYPES = [
   "HotelOS Onboarding Demo",
 ];
 
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
 export function ContactForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [company, setCompany] = useState("");
   const [selectedType, setSelectedType] = useState(PROJECT_TYPES[0]);
   const [message, setMessage] = useState("");
-  const [submitted, setSubmitted] = useState(false);
+  const [website, setWebsite] = useState(""); // Honeypot field
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [successMessage, setSuccessMessage] = useState<string | null>(null);
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    if (!name.trim() || !email.trim() || !message.trim()) return;
-    setSubmitted(true);
+    setError(null);
+
+    const trimmedName = name.trim();
+    const trimmedEmail = email.trim();
+    const trimmedMessage = message.trim();
+
+    if (trimmedName.length < 2) {
+      setError("Please enter your full name (at least 2 characters).");
+      return;
+    }
+    if (!EMAIL_REGEX.test(trimmedEmail)) {
+      setError("Please enter a valid work email address.");
+      return;
+    }
+    if (trimmedMessage.length < 5) {
+      setError("Please describe your project scope (at least 5 characters).");
+      return;
+    }
+
+    setIsSubmitting(true);
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          projectType: selectedType,
+          fullName: trimmedName,
+          workEmail: trimmedEmail,
+          company: company.trim(),
+          projectScope: trimmedMessage,
+          website,
+        }),
+      });
+
+      const data = (await res.json().catch(() => null)) as {
+        success?: boolean;
+        message?: string;
+      } | null;
+
+      if (!res.ok || !data?.success) {
+        setError(data?.message || "Something went wrong. Please try again.");
+        return;
+      }
+
+      setSuccessMessage(
+        data.message || "Thank you for connecting with us! Our team will contact you soon."
+      );
+    } catch {
+      setError("Network error. Please check your connection and try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
-  if (submitted) {
+  if (successMessage) {
     return (
       <div className="rounded-3xl border border-emerald-500/30 bg-emerald-500/10 p-8 sm:p-10 text-center space-y-4">
         <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500 text-2xl text-white shadow-lg">
@@ -34,14 +89,16 @@ export function ContactForm() {
           Inquiry Received!
         </h3>
         <p className="mx-auto max-w-md text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-          Thank you, <strong>{name}</strong>. Our engineering lead at AS-IT SINE has
-          logged your <strong>{selectedType}</strong> inquiry and will respond to{" "}
-          <strong>{email}</strong> within 24 hours.
+          {successMessage}
+        </p>
+        <p className="text-xs text-slate-500 dark:text-slate-400">
+          Submitted for <strong>{selectedType}</strong> • <strong>{email}</strong>
         </p>
         <button
           type="button"
           onClick={() => {
-            setSubmitted(false);
+            setSuccessMessage(null);
+            setError(null);
             setName("");
             setEmail("");
             setCompany("");
@@ -58,8 +115,22 @@ export function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-3xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-[#0b1124] p-7 sm:p-10 shadow-xl space-y-6"
+      noValidate
+      className="rounded-3xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-[#0b1124] p-6 sm:p-10 shadow-xl space-y-6"
     >
+      {/* Honeypot field hidden from real users */}
+      <div className="hidden" aria-hidden="true">
+        <label htmlFor="contact-website">Website</label>
+        <input
+          id="contact-website"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+          value={website}
+          onChange={(e) => setWebsite(e.target.value)}
+        />
+      </div>
+
       <div>
         <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">
           What are we building together?
@@ -97,6 +168,8 @@ export function ContactForm() {
             id="contact-name"
             type="text"
             required
+            minLength={2}
+            maxLength={120}
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Alex Rivera"
@@ -114,6 +187,7 @@ export function ContactForm() {
             id="contact-email"
             type="email"
             required
+            maxLength={254}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="alex@company.com"
@@ -132,6 +206,7 @@ export function ContactForm() {
         <input
           id="contact-company"
           type="text"
+          maxLength={120}
           value={company}
           onChange={(e) => setCompany(e.target.value)}
           placeholder="Acme Ventures"
@@ -149,6 +224,8 @@ export function ContactForm() {
         <textarea
           id="contact-message"
           required
+          minLength={5}
+          maxLength={5000}
           rows={5}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
@@ -157,11 +234,21 @@ export function ContactForm() {
         />
       </div>
 
+      {error && (
+        <div
+          role="alert"
+          className="rounded-xl border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-xs font-medium text-rose-700 dark:text-rose-300"
+        >
+          {error}
+        </div>
+      )}
+
       <button
         type="submit"
-        className="w-full rounded-full sine-gradient-bg py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 transition-transform hover:scale-[1.01] cursor-pointer"
+        disabled={isSubmitting}
+        className="w-full rounded-full sine-gradient-bg py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 transition-transform hover:scale-[1.01] disabled:opacity-60 disabled:cursor-not-allowed cursor-pointer"
       >
-        Send Project Inquiry →
+        {isSubmitting ? "Sending Inquiry..." : "Send Project Inquiry →"}
       </button>
     </form>
   );

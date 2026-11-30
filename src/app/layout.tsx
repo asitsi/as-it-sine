@@ -56,6 +56,9 @@ export const metadata: Metadata = {
     icon: "/logo.png",
     apple: "/logo.png",
   },
+  verification: {
+    google: "zgxl30uz_83GTzANNbQ4t2QQdeZNNulW1hFy59riRhM",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
