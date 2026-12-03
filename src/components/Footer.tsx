@@ -1,6 +1,12 @@
 import Link from "next/link";
 import { BrandLogo } from "./BrandLogo";
-import { CONTACT_EMAIL, COMPANY_LOCATION } from "@/lib/seo";
+import {
+  COMPANY_LOCATION,
+  CONTACT_EMAIL,
+  CONTACT_PHONE,
+  LEGAL_ENTITY_NAME,
+  UDYAM_NUMBER,
+} from "@/lib/seo";
 
 export function Footer() {
   return (
@@ -14,9 +20,15 @@ export function Footer() {
               AS-IT SINE builds high-velocity websites, native mobile apps, cloud SaaS
               platforms, and autonomous AI agents engineered for modern businesses.
             </p>
-            <p className="text-xs font-medium text-slate-500 dark:text-slate-500">
-              {COMPANY_LOCATION}
-            </p>
+            <div className="space-y-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+              <p className="font-semibold text-slate-800 dark:text-slate-200">
+                Legal Entity: {LEGAL_ENTITY_NAME} ({UDYAM_NUMBER})
+              </p>
+              <p>{COMPANY_LOCATION}</p>
+              <p>
+                {CONTACT_EMAIL} | {CONTACT_PHONE}
+              </p>
+            </div>
           </div>
 
           {/* Capabilities */}
@@ -74,6 +86,11 @@ export function Footer() {
                   Privacy Policy
                 </Link>
               </li>
+              <li>
+                <Link href="/terms" className="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">
+                  Terms of Service
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -118,6 +135,9 @@ export function Footer() {
           <div className="flex items-center gap-6">
             <Link href="/privacy-policy" className="hover:text-slate-900 dark:hover:text-white transition-colors">
               Privacy Policy
+            </Link>
+            <Link href="/terms" className="hover:text-slate-900 dark:hover:text-white transition-colors">
+              Terms of Service
             </Link>
             <Link href="/services" className="hover:text-slate-900 dark:hover:text-white transition-colors">
               Services

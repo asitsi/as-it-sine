@@ -7,14 +7,18 @@ export const COMPANY_DESCRIPTION =
   "AS-IT SINE is a next-generation software engineering company crafting high-performance websites, native & cross-platform mobile apps, scalable SaaS platforms, and autonomous AI agents.";
 
 export const CONTACT_EMAIL = "contact@asitsine.com";
-export const CONTACT_PHONE = "+916394066626";
-export const COMPANY_LOCATION = "Pune, India • Global Remote";
+export const CONTACT_PHONE = "+91 63940 66626";
+export const LEGAL_ENTITY_NAME = "AS-IT SINE";
+export const UDYAM_NUMBER = "UDYAM-MH-26-1280703";
+export const COMPANY_LOCATION =
+  "Flat-1503, Megapolish Mystic, Phase 3, Hinjawadi, Pune, Maharashtra - 411057";
 
 interface PageSeoOptions {
   title: string;
   description: string;
   path: string;
   keywords?: string[];
+  ogImagePath?: string;
 }
 
 export function createPageMetadata({
@@ -22,6 +26,7 @@ export function createPageMetadata({
   description,
   path,
   keywords = [],
+  ogImagePath = "/opengraph-image",
 }: PageSeoOptions): Metadata {
   const url = `${SITE_URL}${path}`;
   const defaultKeywords = [
@@ -52,10 +57,10 @@ export function createPageMetadata({
       locale: "en_US",
       images: [
         {
-          url: `${SITE_URL}/logo.png`,
-          width: 800,
-          height: 600,
-          alt: `${COMPANY_NAME} Logo`,
+          url: `${SITE_URL}${ogImagePath}`,
+          width: 1200,
+          height: 630,
+          alt: `${COMPANY_NAME} — ${title}`,
         },
       ],
     },
@@ -63,7 +68,7 @@ export function createPageMetadata({
       card: "summary_large_image",
       title: `${title} | ${COMPANY_NAME}`,
       description,
-      images: [`${SITE_URL}/logo.png`],
+      images: [`${SITE_URL}${ogImagePath}`],
     },
   };
 }

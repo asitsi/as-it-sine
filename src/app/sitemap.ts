@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/hotel-os", priority: 0.95, changeFrequency: "weekly" as const },
     { path: "/hotel/onboarding", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/privacy-policy", priority: 0.5, changeFrequency: "yearly" as const },
+    { path: "/terms", priority: 0.5, changeFrequency: "yearly" as const },
   ];
 
   return routes.map((route) => ({

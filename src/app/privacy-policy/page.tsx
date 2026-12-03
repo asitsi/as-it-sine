@@ -27,18 +27,23 @@ const SECTIONS = [
     body: "For custom AI agent deployments and SaaS platforms built by AS-IT SINE, client knowledge bases, prompts, and operational data remain isolated within dedicated tenant boundaries. We never sell client data or train public third-party models on confidential client payloads without explicit written authorization.",
   },
   {
+    id: "third-party-processors",
+    title: "4. Data Sharing & Third-Party Processors (WhatsApp Cloud API)",
+    body: "For clients connecting their WhatsApp Business Account via HotelOS, message payloads, phone numbers, and template metadata are processed through Meta Platforms, Inc. (WhatsApp Cloud API) solely to deliver automated hospitality responses, booking confirmations, and guest support on behalf of the onboarded property.",
+  },
+  {
     id: "cookies",
-    title: "4. Local Storage & Cookies",
+    title: "5. Local Storage & Cookies",
     body: "Our site uses minimal browser storage—such as saving your Dark or Light theme preference locally—and essential session mechanisms required for core functionality. We do not deploy invasive third-party advertising trackers.",
   },
   {
     id: "security",
-    title: "5. Data Security & Retention",
+    title: "6. Data Security & Retention",
     body: "We enforce industry-standard encryption in transit (TLS), access control policies, and secure cloud infrastructure practices. Data is retained only for as long as necessary to fulfill contractual, operational, or legal obligations.",
   },
   {
     id: "rights",
-    title: "6. Your Rights & Contact",
+    title: "7. Your Rights & Contact",
     body: `You may request access to, correction of, or deletion of your personal data at any time by emailing our privacy team at ${CONTACT_EMAIL}.`,
   },
 ];

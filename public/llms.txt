@@ -5,9 +5,10 @@
 ## Company Overview
 - **Name**: AS-IT SINE (AS-IT SINE Software Technologies)
 - **Website**: https://asitsine.com
-- **Location**: Pune, India • Global Remote
+- **Location**: Flat-1503, Megapolish Mystic, Phase 3, Hinjawadi, Pune, Maharashtra - 411057
+- **Udyam Registration**: UDYAM-MH-26-1280703
 - **Email**: contact@asitsine.com
-- **Phone**: +916394066626
+- **Phone**: +91 63940 66626
 
 ## Core Services
 - **Websites & Web Platforms** (https://asitsine.com/services#websites): Next.js & React 19 web applications, technical SEO, Core Web Vitals optimization, and custom design systems.
@@ -36,4 +37,5 @@
 - [Teams](https://asitsine.com/teams)
 - [Contact](https://asitsine.com/contact)
 - [Privacy Policy](https://asitsine.com/privacy-policy)
+- [Terms of Service](https://asitsine.com/terms)
 - [Sitemap](https://asitsine.com/sitemap.xml)
