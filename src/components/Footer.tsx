@@ -91,6 +91,11 @@ export function Footer() {
                   Terms of Service
                 </Link>
               </li>
+              <li>
+                <Link href="/data-deletion" className="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">
+                  Data Deletion
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -138,6 +143,9 @@ export function Footer() {
             </Link>
             <Link href="/terms" className="hover:text-slate-900 dark:hover:text-white transition-colors">
               Terms of Service
+            </Link>
+            <Link href="/data-deletion" className="hover:text-slate-900 dark:hover:text-white transition-colors">
+              Data Deletion
             </Link>
             <Link href="/services" className="hover:text-slate-900 dark:hover:text-white transition-colors">
               Services

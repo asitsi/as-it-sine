@@ -38,4 +38,5 @@
 - [Contact](https://asitsine.com/contact)
 - [Privacy Policy](https://asitsine.com/privacy-policy)
 - [Terms of Service](https://asitsine.com/terms)
+- [Data Deletion](https://asitsine.com/data-deletion)
 - [Sitemap](https://asitsine.com/sitemap.xml)
