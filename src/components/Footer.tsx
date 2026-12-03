@@ -136,7 +136,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-200/80 dark:border-slate-800/80 pt-8 text-xs text-slate-500 dark:text-slate-400 sm:flex-row">
-          <p>© 2026 AS-IT SINE Software Technologies. All rights reserved.</p>
+          <p>© 2026 AS-IT SINE. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <Link href="/privacy-policy" className="hover:text-slate-900 dark:hover:text-white transition-colors">
               Privacy Policy

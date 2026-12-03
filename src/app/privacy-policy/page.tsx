@@ -72,7 +72,7 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="mt-4 text-sm font-medium text-slate-500 dark:text-slate-400">
-            Effective Date: November 27, 2026 • AS-IT SINE Software Technologies
+            Effective Date: November 27, 2026 • AS-IT SINE
           </p>
         </div>
       </section>
