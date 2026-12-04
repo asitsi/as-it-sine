@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   creator: COMPANY_NAME,
   publisher: COMPANY_NAME,
   keywords: [
-    "AS-IT SINE",
+    "As-it sine",
     "software engineering company",
     "custom website development",
     "mobile app development",

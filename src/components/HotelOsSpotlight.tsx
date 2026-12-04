@@ -111,7 +111,7 @@ export function HotelOsSpotlight() {
                 >
                   Introducing{" "}
                   <span className="bg-gradient-to-r from-cyan-400 via-blue-500 to-violet-500 bg-clip-text text-transparent animate-gradient-pan">
-                    AS-IT SINE HotelOS
+                    As-it sine HotelOS
                   </span>
                 </h2>
 

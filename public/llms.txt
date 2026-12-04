@@ -1,9 +1,9 @@
-# AS-IT SINE
+# As-it sine
 
 > Software engineering company building high-velocity websites, mobile apps, scalable SaaS platforms, and autonomous AI agents.
 
 ## Company Overview
-- **Name**: AS-IT SINE (AS-IT SINE Software Technologies)
+- **Name**: As-it sine (As-it sine Software Technologies)
 - **Website**: https://asitsine.com
 - **Location**: Flat-1503, Megapolish Mystic, Phase 3, Hinjawadi, Pune, Maharashtra - 411057
 - **Udyam Registration**: UDYAM-MH-26-1280703
@@ -16,7 +16,7 @@
 - **SaaS Engineering** (https://asitsine.com/services#saas): Multi-tenant cloud architectures, subscription billing (Stripe), role-based access, and analytics dashboards.
 - **Autonomous AI Agents** (https://asitsine.com/services#ai-agents): Production LLM agents, RAG knowledge bases, tool-calling pipelines, and multi-agent workflow automation.
 
-## Newly Launched Product: AS-IT SINE HotelOS
+## Newly Launched Product: As-it sine HotelOS
 - **Product Page**: https://asitsine.com/hotel-os
 - **Property Onboarding**: https://asitsine.com/hotel/onboarding
 - **Summary**: 24/7 WhatsApp AI Concierge & Direct Booking Engine for Hotels.
@@ -31,7 +31,7 @@
 ## Official Pages
 - [Home](https://asitsine.com/)
 - [Services](https://asitsine.com/services)
-- [AS-IT SINE HotelOS](https://asitsine.com/hotel-os)
+- [As-it sine HotelOS](https://asitsine.com/hotel-os)
 - [Hotel Onboarding](https://asitsine.com/hotel/onboarding)
 - [About](https://asitsine.com/about)
 - [Teams](https://asitsine.com/teams)

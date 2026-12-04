@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "AS-IT SINE HotelOS — 24/7 WhatsApp AI Concierge & Direct Booking Engine";
+export const alt = "As-it sine HotelOS — 24/7 WhatsApp AI Concierge & Direct Booking Engine";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -40,7 +40,7 @@ export default function HotelOsOpenGraphImage() {
               letterSpacing: "0.04em",
             }}
           >
-            NEWLY LAUNCHED • AS-IT SINE HotelOS
+            NEWLY LAUNCHED • As-it sine HotelOS
           </div>
           <div style={{ fontSize: 22, color: "#38bdf8", fontWeight: 600 }}>
             asitsine.com/hotel-os

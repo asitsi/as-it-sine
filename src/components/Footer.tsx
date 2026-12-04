@@ -17,7 +17,7 @@ export function Footer() {
           <div className="space-y-4">
             <BrandLogo compact />
             <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400 max-w-xs">
-              AS-IT SINE builds high-velocity websites, native mobile apps, cloud SaaS
+              As-it sine builds high-velocity websites, native mobile apps, cloud SaaS
               platforms, and autonomous AI agents engineered for modern businesses.
             </p>
             <div className="space-y-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
@@ -106,7 +106,7 @@ export function Footer() {
               New Launch
             </span>
             <h3 className="mt-2.5 text-base font-bold text-slate-900 dark:text-white">
-              AS-IT SINE HotelOS
+              As-it sine HotelOS
             </h3>
             <p className="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
               24/7 WhatsApp AI Concierge &amp; Direct Booking Engine for hotels with 0%
@@ -136,7 +136,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-200/80 dark:border-slate-800/80 pt-8 text-xs text-slate-500 dark:text-slate-400 sm:flex-row">
-          <p>© 2026 as-it sine. All rights reserved.</p>
+          <p>© 2026 As-it sine. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <Link href="/privacy-policy" className="hover:text-slate-900 dark:hover:text-white transition-colors">
               Privacy Policy

@@ -10,18 +10,18 @@ import {
 } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Terms of Service — AS-IT SINE & HotelOS",
+  title: "Terms of Service — As-it sine & HotelOS",
   description:
-    "Terms of Service governing AS-IT SINE software services, HotelOS SaaS, and WhatsApp Business API automation.",
+    "Terms of Service governing As-it sine software services, HotelOS SaaS, and WhatsApp Business API automation.",
   path: "/terms",
-  keywords: ["AS-IT SINE terms of service", "HotelOS terms", "WhatsApp automation terms"],
+  keywords: ["As-it sine terms of service", "HotelOS terms", "WhatsApp automation terms"],
 });
 
 const TERMS_SECTIONS = [
   {
     id: "scope",
     title: "1. Scope of HotelOS SaaS & Software Services",
-    body: "AS-IT SINE provides custom software engineering (websites, mobile apps, SaaS platforms, and AI agents) as well as AS-IT SINE HotelOS—a WhatsApp AI Concierge, direct booking engine, in-room QR dining, and digital pre-check-in SaaS platform for hospitality properties.",
+    body: "As-it sine provides custom software engineering (websites, mobile apps, SaaS platforms, and AI agents) as well as As-it sine HotelOS—a WhatsApp AI Concierge, direct booking engine, in-room QR dining, and digital pre-check-in SaaS platform for hospitality properties.",
   },
   {
     id: "client-responsibilities",
@@ -31,12 +31,12 @@ const TERMS_SECTIONS = [
   {
     id: "payments",
     title: "3. Payment & Subscription Terms",
-    body: "Direct guest booking and F&B payments processed through HotelOS settle directly into the onboarded hotel's connected merchant payment gateway (such as Razorpay, Cashfree, or Stripe) with zero booking commission charged by AS-IT SINE. SaaS subscription fees or custom development milestones are billed as agreed in the applicable order form or service agreement.",
+    body: "Direct guest booking and F&B payments processed through HotelOS settle directly into the onboarded hotel's connected merchant payment gateway (such as Razorpay, Cashfree, or Stripe) with zero booking commission charged by As-it sine. SaaS subscription fees or custom development milestones are billed as agreed in the applicable order form or service agreement.",
   },
   {
     id: "liability",
     title: "4. Limitation of Liability",
-    body: "To the maximum extent permitted by applicable law, AS-IT SINE shall not be liable for any indirect, incidental, special, or consequential damages, including loss of revenue, data, or third-party platform downtime (including Meta WhatsApp Cloud API, PMS/OTA channel managers, or payment gateway outages).",
+    body: "To the maximum extent permitted by applicable law, As-it sine shall not be liable for any indirect, incidental, special, or consequential damages, including loss of revenue, data, or third-party platform downtime (including Meta WhatsApp Cloud API, PMS/OTA channel managers, or payment gateway outages).",
   },
   {
     id: "governing-law",
@@ -82,7 +82,7 @@ export default function TermsPage() {
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-[#0b1124] p-8 sm:p-12 shadow-sm space-y-10">
             <p className="text-base leading-relaxed text-slate-600 dark:text-slate-300">
-              By accessing <strong>asitsine.com</strong>, using <strong>AS-IT SINE HotelOS</strong>,
+              By accessing <strong>asitsine.com</strong>, using <strong>As-it sine HotelOS</strong>,
               or engaging <strong>{LEGAL_ENTITY_NAME}</strong> for software services, you agree to
               the following Terms of Service.
             </p>

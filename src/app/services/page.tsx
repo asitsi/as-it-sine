@@ -5,14 +5,14 @@ import { createPageMetadata, getBreadcrumbSchema, SITE_URL } from "@/lib/seo";
 export const metadata = createPageMetadata({
   title: "Services — Websites, Mobile Apps, SaaS & Autonomous AI Agents",
   description:
-    "Explore AS-IT SINE software services: custom SEO websites, iOS & Android mobile apps, scalable multi-tenant SaaS platforms, and autonomous AI agents.",
+    "Explore As-it sine software services: custom SEO websites, iOS & Android mobile apps, scalable multi-tenant SaaS platforms, and autonomous AI agents.",
   path: "/services",
   keywords: [
     "website development services",
     "mobile app development",
     "SaaS architecture",
     "AI agent development",
-    "AS-IT SINE services",
+    "As-it sine services",
   ],
 });
 
@@ -87,13 +87,13 @@ export default function ServicesPage() {
     serviceType: "Software Development & AI Agent Engineering",
     provider: {
       "@type": "Organization",
-      name: "AS-IT SINE",
+      name: "As-it sine",
       url: SITE_URL,
     },
     areaServed: "Worldwide",
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "AS-IT SINE Offerings",
+      name: "As-it sine Offerings",
       itemListElement: OFFERINGS.map((o) => ({
         "@type": "Offer",
         itemOffered: {
@@ -129,7 +129,7 @@ export default function ServicesPage() {
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
             Whether you are launching an MVP or modernizing enterprise workflows with AI
-            agents, AS-IT SINE delivers end-to-end engineering across Web, Mobile, SaaS,
+            agents, As-it sine delivers end-to-end engineering across Web, Mobile, SaaS,
             and AI.
           </p>
         </div>
@@ -200,7 +200,7 @@ export default function ServicesPage() {
                 Newly Launched SaaS Product
               </span>
               <h2 className="mt-1 text-2xl font-bold text-slate-950 dark:text-white">
-                See Our Engineering in Action with AS-IT SINE HotelOS
+                See Our Engineering in Action with As-it sine HotelOS
               </h2>
               <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
                 Experience our live 5-step hotel onboarding platform built on this exact stack.

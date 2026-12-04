@@ -3,11 +3,11 @@ import { SineWaveBackdrop } from "@/components/SineWaveBackdrop";
 import { createPageMetadata, getBreadcrumbSchema } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "About AS-IT SINE — Our Story, Mission & Engineering Philosophy",
+  title: "About As-it sine — Our Story, Mission & Engineering Philosophy",
   description:
-    "Learn how AS-IT SINE combines harmonic design with deep engineering to build websites, mobile apps, SaaS products, and autonomous AI agents.",
+    "Learn how As-it sine combines harmonic design with deep engineering to build websites, mobile apps, SaaS products, and autonomous AI agents.",
   path: "/about",
-  keywords: ["About AS-IT SINE", "software studio", "AI engineering company", "SaaS builders"],
+  keywords: ["About As-it sine", "software studio", "AI engineering company", "SaaS builders"],
 });
 
 const VALUES = [
@@ -55,14 +55,14 @@ export default function AboutPage() {
         <SineWaveBackdrop />
         <div className="relative mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
           <span className="inline-flex items-center rounded-full border border-cyan-500/30 bg-white/80 dark:bg-slate-900/80 px-4 py-1 text-xs font-bold uppercase tracking-widest text-cyan-700 dark:text-cyan-300 backdrop-blur-md">
-            About AS-IT SINE
+            About As-it sine
           </span>
           <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-5xl lg:text-6xl">
             Where Clean Engineering Meets{" "}
             <span className="sine-gradient-text">Autonomous Intelligence.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
-            AS-IT SINE is a modern software technology company dedicated to building
+            As-it sine is a modern software technology company dedicated to building
             resilient digital products—from lightning-fast websites and mobile apps to
             enterprise SaaS ecosystems and autonomous AI agents.
           </p>
@@ -75,11 +75,11 @@ export default function AboutPage() {
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
             <div className="space-y-6">
               <h2 className="text-3xl font-extrabold text-slate-950 dark:text-white sm:text-4xl">
-                Why &ldquo;AS-IT SINE&rdquo;?
+                Why &ldquo;As-it sine&rdquo;?
               </h2>
               <p className="text-base leading-relaxed text-slate-600 dark:text-slate-300">
                 A sine wave is nature&apos;s purest representation of smooth oscillation,
-                energy transfer, and predictable rhythm. We founded AS-IT SINE with that
+                energy transfer, and predictable rhythm. We founded As-it sine with that
                 exact philosophy: software shouldn&apos;t feel fragile or fragmented—it
                 should flow effortlessly across web, mobile, cloud, and AI layers.
               </p>
@@ -87,7 +87,7 @@ export default function AboutPage() {
                 Alongside client product engineering, our internal R&amp;D lab builds
                 focused SaaS products—most recently launching{" "}
                 <strong className="text-slate-900 dark:text-white">
-                  AS-IT SINE HotelOS
+                  As-it sine HotelOS
                 </strong>
                 , our streamlined hospitality onboarding platform.
               </p>

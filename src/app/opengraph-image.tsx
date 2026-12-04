@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "AS-IT SINE — Websites, Mobile Apps, SaaS & Autonomous AI Agents";
+export const alt = "As-it sine — Websites, Mobile Apps, SaaS & Autonomous AI Agents";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -40,7 +40,7 @@ export default function OpenGraphImage() {
               letterSpacing: "0.06em",
             }}
           >
-            AS-IT SINE
+            As-it sine
           </div>
           <div style={{ fontSize: 22, color: "#38bdf8", fontWeight: 600 }}>
             asitsine.com
@@ -74,7 +74,7 @@ export default function OpenGraphImage() {
             color: "#94a3b8",
           }}
         >
-          <div>Now Shipping: AS-IT SINE HotelOS (24/7 WhatsApp AI Concierge)</div>
+          <div>Now Shipping: As-it sine HotelOS (24/7 WhatsApp AI Concierge)</div>
           <div style={{ color: "#38bdf8", fontWeight: 600 }}>Pune, India • Global</div>
         </div>
       </div>

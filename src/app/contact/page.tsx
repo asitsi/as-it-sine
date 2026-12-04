@@ -10,11 +10,11 @@ import {
 } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Contact AS-IT SINE — Start Your Website, App, SaaS or AI Agent Project",
+  title: "Contact As-it sine — Start Your Website, App, SaaS or AI Agent Project",
   description:
-    "Get in touch with AS-IT SINE to build your website, mobile app, SaaS platform, or autonomous AI agent, or request a demo of our HotelOS product.",
+    "Get in touch with As-it sine to build your website, mobile app, SaaS platform, or autonomous AI agent, or request a demo of our HotelOS product.",
   path: "/contact",
-  keywords: ["contact AS-IT SINE", "hire AI engineers", "SaaS consultation", "HotelOS demo"],
+  keywords: ["contact As-it sine", "hire AI engineers", "SaaS consultation", "HotelOS demo"],
 });
 
 export default function ContactPage() {

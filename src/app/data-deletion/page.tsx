@@ -10,12 +10,12 @@ import {
 } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Data Deletion Instructions — AS-IT SINE & HotelOS",
+  title: "Data Deletion Instructions — As-it sine & HotelOS",
   description:
-    "Step-by-step instructions for hotel admins and WhatsApp end-users to request deletion of WABA tokens, uploaded RAG files, and chat logs from AS-IT SINE HotelOS.",
+    "Step-by-step instructions for hotel admins and WhatsApp end-users to request deletion of WABA tokens, uploaded RAG files, and chat logs from As-it sine HotelOS.",
   path: "/data-deletion",
   keywords: [
-    "AS-IT SINE data deletion",
+    "As-it sine data deletion",
     "HotelOS data deletion",
     "WhatsApp data deletion request",
   ],
@@ -25,7 +25,7 @@ const DELETION_STEPS = [
   {
     step: "Step 1",
     title: "Send a Deletion Request Email",
-    body: `Email ${CONTACT_EMAIL} from your registered hotel admin email address or include the WhatsApp phone number associated with your interaction. Use the subject line: "Data Deletion Request — HotelOS / AS-IT SINE".`,
+    body: `Email ${CONTACT_EMAIL} from your registered hotel admin email address or include the WhatsApp phone number associated with your interaction. Use the subject line: "Data Deletion Request — HotelOS / As-it sine".`,
   },
   {
     step: "Step 2",
@@ -78,7 +78,7 @@ export default function DataDeletionPage() {
             <p className="text-base leading-relaxed text-slate-600 dark:text-slate-300">
               In accordance with Meta Platform Terms and applicable data protection laws,
               hotel administrators and WhatsApp end-users interacting with{" "}
-              <strong>AS-IT SINE HotelOS</strong> can request complete deletion of their
+              <strong>As-it sine HotelOS</strong> can request complete deletion of their
               personal data, WABA tokens, uploaded RAG files, and chat logs at any time.
             </p>
 

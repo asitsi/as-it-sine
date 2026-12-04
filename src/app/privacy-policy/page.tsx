@@ -3,18 +3,18 @@ import { SineWaveBackdrop } from "@/components/SineWaveBackdrop";
 import { CONTACT_EMAIL, createPageMetadata, getBreadcrumbSchema } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Privacy Policy — AS-IT SINE Data Protection & Security",
+  title: "Privacy Policy — As-it sine Data Protection & Security",
   description:
-    "Read the AS-IT SINE Privacy Policy covering our websites, mobile apps, SaaS platforms, autonomous AI agents, and HotelOS onboarding services.",
+    "Read the As-it sine Privacy Policy covering our websites, mobile apps, SaaS platforms, autonomous AI agents, and HotelOS onboarding services.",
   path: "/privacy-policy",
-  keywords: ["AS-IT SINE privacy policy", "data protection", "AI data privacy", "SaaS security"],
+  keywords: ["As-it sine privacy policy", "data protection", "AI data privacy", "SaaS security"],
 });
 
 const SECTIONS = [
   {
     id: "collection",
     title: "1. Information We Collect",
-    body: "When you interact with AS-IT SINE websites, mobile apps, SaaS tools, or our HotelOS onboarding workflow, we may collect contact details (name, email, phone, company name), property or project onboarding inputs you explicitly submit, and essential technical diagnostics (browser type, theme preference, and anonymized usage telemetry).",
+    body: "When you interact with As-it sine websites, mobile apps, SaaS tools, or our HotelOS onboarding workflow, we may collect contact details (name, email, phone, company name), property or project onboarding inputs you explicitly submit, and essential technical diagnostics (browser type, theme preference, and anonymized usage telemetry).",
   },
   {
     id: "usage",
@@ -24,7 +24,7 @@ const SECTIONS = [
   {
     id: "ai-agents",
     title: "3. AI Agents & Client Data Isolation",
-    body: "For custom AI agent deployments and SaaS platforms built by AS-IT SINE, client knowledge bases, prompts, and operational data remain isolated within dedicated tenant boundaries. We never sell client data or train public third-party models on confidential client payloads without explicit written authorization.",
+    body: "For custom AI agent deployments and SaaS platforms built by As-it sine, client knowledge bases, prompts, and operational data remain isolated within dedicated tenant boundaries. We never sell client data or train public third-party models on confidential client payloads without explicit written authorization.",
   },
   {
     id: "third-party-processors",
@@ -72,7 +72,7 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="mt-4 text-sm font-medium text-slate-500 dark:text-slate-400">
-            Effective Date: November 27, 2026 • as-it sine
+            Effective Date: November 27, 2026 • As-it sine
           </p>
         </div>
       </section>
@@ -82,7 +82,7 @@ export default function PrivacyPolicyPage() {
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-[#0b1124] p-8 sm:p-12 shadow-sm space-y-10">
             <p className="text-base leading-relaxed text-slate-600 dark:text-slate-300">
-              At <strong>AS-IT SINE</strong>, protecting your privacy and securing your
+              At <strong>As-it sine</strong>, protecting your privacy and securing your
               software ecosystems is foundational to everything we engineer. This Privacy
               Policy explains how we handle information across our corporate website,
               mobile applications, SaaS platforms, AI agent solutions, and HotelOS

@@ -3,11 +3,11 @@ import { SineWaveBackdrop } from "@/components/SineWaveBackdrop";
 import { createPageMetadata, getBreadcrumbSchema } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Our Teams — Engineering, AI & Design Pods at AS-IT SINE",
+  title: "Our Teams — Engineering, AI & Design Pods at As-it sine",
   description:
-    "Meet the specialized engineering pods at AS-IT SINE across Web Platforms, Mobile Apps, Cloud SaaS, Autonomous AI Agents, and Product Design.",
+    "Meet the specialized engineering pods at As-it sine across Web Platforms, Mobile Apps, Cloud SaaS, Autonomous AI Agents, and Product Design.",
   path: "/teams",
-  keywords: ["AS-IT SINE team", "AI engineers", "SaaS architects", "mobile developers"],
+  keywords: ["As-it sine team", "AI engineers", "SaaS architects", "mobile developers"],
 });
 
 const TEAM_PODS = [
@@ -16,7 +16,7 @@ const TEAM_PODS = [
     name: "Asit Singh",
     role: "Founder & Chief Systems Architect",
     pod: "Executive & Architecture",
-    bio: "Leads product vision, multi-tenant SaaS architecture, and AI-native software strategy across AS-IT SINE client engagements and HotelOS.",
+    bio: "Leads product vision, multi-tenant SaaS architecture, and AI-native software strategy across As-it sine client engagements and HotelOS.",
     skills: ["System Design", "Next.js", "SaaS Strategy", "AI Orchestration"],
   },
   {
@@ -86,7 +86,7 @@ export default function TeamsPage() {
             <span className="sine-gradient-text">Unified Execution.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
-            At AS-IT SINE, cross-functional engineering pods combine design, frontend,
+            At As-it sine, cross-functional engineering pods combine design, frontend,
             mobile, cloud SaaS, and AI agent expertise to ship faster without cutting corners.
           </p>
         </div>
@@ -141,7 +141,7 @@ export default function TeamsPage() {
           <div className="mt-16 rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-[#070b1a] p-8 sm:p-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
             <div>
               <h2 className="text-2xl font-bold text-slate-950 dark:text-white">
-                Want a Dedicated AS-IT SINE Pod on Your Roadmap?
+                Want a Dedicated As-it sine Pod on Your Roadmap?
               </h2>
               <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
                 Tell us what you&apos;re building and we&apos;ll assemble the right engineering team.

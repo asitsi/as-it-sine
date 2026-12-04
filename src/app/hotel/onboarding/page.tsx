@@ -110,7 +110,7 @@ export default function HotelOnboardingPage() {
         <div className="text-center mb-10">
           <span className="inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-white/80 dark:bg-slate-900/80 px-4 py-1 text-xs font-bold uppercase tracking-widest text-cyan-700 dark:text-cyan-300 backdrop-blur-md mb-4">
             <span className="h-2 w-2 rounded-full bg-cyan-500 animate-pulse" />
-            AS-IT SINE HotelOS • Newly Launched Product
+            As-it sine HotelOS • Newly Launched Product
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white mb-2">
             🏨 Hotel <span className="sine-gradient-text">Onboarding</span>
@@ -441,7 +441,7 @@ export default function HotelOnboardingPage() {
 
         {/* Footer note */}
         <p className="text-center text-slate-500 dark:text-slate-400 text-sm mt-8">
-          Need help? Contact our AS-IT SINE support team for assistance
+          Need help? Contact our As-it sine support team for assistance
         </p>
       </div>
     </div>

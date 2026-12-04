@@ -5,12 +5,12 @@ import { HotelOsSpotlight } from "@/components/HotelOsSpotlight";
 import { createPageMetadata, SITE_URL } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "AS-IT SINE | Websites, Mobile Apps, SaaS & Autonomous AI Agents",
+  title: "As-it sine | Websites, Mobile Apps, SaaS & Autonomous AI Agents",
   description:
-    "AS-IT SINE engineers custom websites, mobile apps, scalable SaaS platforms, and autonomous AI agents. Discover our newly launched HotelOS onboarding platform.",
+    "As-it sine engineers custom websites, mobile apps, scalable SaaS platforms, and autonomous AI agents. Discover our newly launched HotelOS onboarding platform.",
   path: "/",
   keywords: [
-    "AS-IT SINE",
+    "As-it sine",
     "AI agent development",
     "SaaS development company",
     "mobile app agency",
@@ -62,16 +62,16 @@ export default function HomePage() {
   const productSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "AS-IT SINE HotelOS",
+    name: "As-it sine HotelOS",
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
     url: `${SITE_URL}/hotel/onboarding`,
     creator: {
       "@type": "Organization",
-      name: "AS-IT SINE",
+      name: "As-it sine",
     },
     description:
-      "Newly launched hotel & hospitality SaaS onboarding engine by AS-IT SINE for rapid property setup, amenity indexing, and multi-currency pricing.",
+      "Newly launched hotel & hospitality SaaS onboarding engine by As-it sine for rapid property setup, amenity indexing, and multi-currency pricing.",
   };
 
   return (
@@ -91,7 +91,7 @@ export default function HomePage() {
             <div className="lg:col-span-7 space-y-8">
               <div className="inline-flex items-center gap-2.5 rounded-full border border-cyan-500/30 bg-white/80 dark:bg-slate-900/80 px-4 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm backdrop-blur-md">
                 <span className="h-2 w-2 rounded-full bg-cyan-500 animate-ping" />
-                <span>AS-IT SINE Software Studio • Now Shipping HotelOS</span>
+                <span>As-it sine Software Studio • Now Shipping HotelOS</span>
               </div>
 
               <h1 className="text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-6xl lg:text-[3.75rem] lg:leading-[1.08]">
@@ -111,7 +111,7 @@ export default function HomePage() {
                   href="/contact"
                   className="inline-flex items-center gap-2 rounded-full sine-gradient-bg px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-600/25 transition-all hover:scale-[1.02] hover:shadow-cyan-500/30"
                 >
-                  Build With AS-IT SINE
+                  Build With As-it sine
                   <span aria-hidden="true">→</span>
                 </Link>
                 <Link
@@ -146,7 +146,7 @@ export default function HomePage() {
                   <div className="rounded-xl bg-white p-2 shadow-sm ring-1 ring-slate-200/80">
                     <Image
                       src="/logo.png"
-                      alt="AS-IT SINE Official Brand Mark"
+                      alt="As-it sine Official Brand Mark"
                       width={110}
                       height={70}
                       className="h-9 w-auto object-contain"
@@ -271,7 +271,7 @@ export default function HomePage() {
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-base text-white/90 sm:text-lg">
               Whether you need a conversion-focused website, a mobile app, a custom SaaS
-              platform, or intelligent AI agents, AS-IT SINE turns vision into production code.
+              platform, or intelligent AI agents, As-it sine turns vision into production code.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Link

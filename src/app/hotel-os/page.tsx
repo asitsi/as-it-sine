@@ -5,7 +5,7 @@ import { HotelOsFaq } from "@/components/HotelOsFaq";
 import { createPageMetadata, getBreadcrumbSchema, SITE_URL } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "AS-IT SINE HotelOS — 24/7 WhatsApp AI Concierge & Direct Booking Engine",
+  title: "As-it sine HotelOS — 24/7 WhatsApp AI Concierge & Direct Booking Engine",
   description:
     "Turn every WhatsApp message into a direct commission-free hotel booking, room service order, and 5-star review. Syncs with eZee, STAAH, Goibibo & MakeMyTrip.",
   path: "/hotel-os",
@@ -13,7 +13,7 @@ export const metadata = createPageMetadata({
   keywords: [
     "WhatsApp AI Concierge for Hotels",
     "Direct Hotel Booking Engine",
-    "HotelOS AS-IT SINE",
+    "HotelOS As-it sine",
     "In-room QR food ordering",
     "Hotel Pre-Check-In KYC WhatsApp",
     "eZee STAAH WhatsApp sync",
@@ -175,7 +175,7 @@ const FAQS = [
 export default function HotelOsPage() {
   const breadcrumb = getBreadcrumbSchema([
     { name: "Home", path: "/" },
-    { name: "AS-IT SINE HotelOS", path: "/hotel-os" },
+    { name: "As-it sine HotelOS", path: "/hotel-os" },
   ]);
 
   const faqSchema = {
@@ -194,11 +194,11 @@ export default function HotelOsPage() {
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "AS-IT SINE HotelOS",
+    name: "As-it sine HotelOS",
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web, WhatsApp Business",
     url: `${SITE_URL}/hotel-os`,
-    creator: { "@type": "Organization", name: "AS-IT SINE" },
+    creator: { "@type": "Organization", name: "As-it sine" },
     description:
       "24/7 WhatsApp AI Concierge & Direct Booking Engine for Hotels with In-Room QR Dining, Pre-Check-In KYC OCR, PMS/OTA Sync, and 0% Commission Direct Payouts.",
   };

@@ -4,7 +4,7 @@ export function SineWaveBackdrop() {
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 overflow-hidden select-none"
     >
-      {/* Ambient radial glows matching AS-IT SINE cyan -> blue -> violet palette */}
+      {/* Ambient radial glows matching As-it sine cyan -> blue -> violet palette */}
       <div className="absolute -top-40 -left-32 h-[30rem] w-[30rem] rounded-full bg-cyan-400/20 dark:bg-cyan-500/15 blur-3xl animate-pulse-glow" />
       <div className="absolute top-1/4 -right-32 h-[34rem] w-[34rem] rounded-full bg-violet-500/20 dark:bg-violet-600/15 blur-3xl animate-pulse-glow" />
       <div className="absolute -bottom-40 left-1/3 h-[28rem] w-[28rem] rounded-full bg-blue-500/15 dark:bg-blue-600/10 blur-3xl" />
