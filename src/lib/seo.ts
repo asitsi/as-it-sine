@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://asitsine.com";
-export const COMPANY_NAME = "AS-IT SINE";
+export const COMPANY_NAME = "as-it sine";
 export const COMPANY_TAGLINE = "Engineering Websites, Mobile Apps, SaaS & Autonomous AI Agents";
 export const COMPANY_DESCRIPTION =
   "AS-IT SINE is a next-generation software engineering company crafting high-performance websites, native & cross-platform mobile apps, scalable SaaS platforms, and autonomous AI agents.";
 
 export const CONTACT_EMAIL = "contact@asitsine.com";
 export const CONTACT_PHONE = "+91 63940 66626";
-export const LEGAL_ENTITY_NAME = "AS-IT SINE";
+export const LEGAL_ENTITY_NAME = "as-it sine";
 export const UDYAM_NUMBER = "UDYAM-MH-26-1280703";
 export const COMPANY_LOCATION =
   "Flat-1503, Megapolish Mystic, Phase 3, Hinjawadi, Pune, Maharashtra - 411057";
