@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SineWaveBackdrop } from "@/components/SineWaveBackdrop";
-import { createPageMetadata, getBreadcrumbSchema, SITE_URL } from "@/lib/seo";
+import { HotelOsFaq } from "@/components/HotelOsFaq";
+import { createPageMetadata, getBreadcrumbSchema, getFaqSchema, SITE_URL } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
   title: "Services — Websites, Mobile Apps, SaaS & Autonomous AI Agents",
@@ -75,7 +76,26 @@ const OFFERINGS = [
   },
 ];
 
+const SERVICE_FAQS = [
+  {
+    question: "Which technologies does As-it sine use for websites and SaaS?",
+    answer:
+      "We build websites and SaaS platforms using Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, and cloud infrastructure on AWS or GCP with Stripe/Razorpay billing.",
+  },
+  {
+    question: "Can As-it sine build custom AI agents integrated with our existing tools?",
+    answer:
+      "Yes. Our AI Agents Lab builds tool-calling multi-agent workflows, RAG knowledge bases over your private documents, and CRM/WhatsApp/webhook integrations with strict guardrails.",
+  },
+  {
+    question: "Do you support both iOS and Android mobile app development?",
+    answer:
+      "Yes. We deliver cross-platform React Native and Flutter apps as well as native iOS/Android bridges, including push notifications, biometric auth, and App Store/Play Store deployment.",
+  },
+];
+
 export default function ServicesPage() {
+  const faqSchema = getFaqSchema(SERVICE_FAQS);
   const breadcrumb = getBreadcrumbSchema([
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
@@ -114,6 +134,10 @@ export default function ServicesPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
       {/* Hero */}
@@ -221,6 +245,20 @@ export default function ServicesPage() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+      {/* Services FAQ */}
+      <section className="py-16 sm:py-20">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-10">
+            <p className="text-xs font-bold uppercase tracking-widest text-cyan-600 dark:text-cyan-400">
+              Engineering FAQ
+            </p>
+            <h2 className="mt-2 text-2xl font-extrabold text-slate-950 dark:text-white sm:text-3xl">
+              Common Questions About Our Services
+            </h2>
+          </div>
+          <HotelOsFaq items={SERVICE_FAQS} />
         </div>
       </section>
     </>

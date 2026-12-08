@@ -2,7 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { SineWaveBackdrop } from "@/components/SineWaveBackdrop";
 import { HotelOsSpotlight } from "@/components/HotelOsSpotlight";
-import { createPageMetadata, SITE_URL } from "@/lib/seo";
+import { HotelOsFaq } from "@/components/HotelOsFaq";
+import { createPageMetadata, getFaqSchema, SITE_URL } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
   title: "As-it sine | Websites, Mobile Apps, SaaS & Autonomous AI Agents",
@@ -58,7 +59,26 @@ const SERVICES = [
   },
 ];
 
+const HOME_FAQS = [
+  {
+    question: "What services does As-it sine offer?",
+    answer:
+      "As-it sine builds high-velocity Next.js websites, iOS and Android mobile apps, multi-tenant SaaS platforms, and autonomous AI agents for businesses globally from Pune, India.",
+  },
+  {
+    question: "What is As-it sine HotelOS?",
+    answer:
+      "As-it sine HotelOS is our 24/7 WhatsApp AI Concierge and Direct Booking Engine for hotels. It enables 0% commission direct bookings, in-room QR dining, 10-second pre-check-in KYC, and optional PMS/OTA sync with eZee, STAAH, Goibibo, and MakeMyTrip.",
+  },
+  {
+    question: "How can I start a software or AI agent project with As-it sine?",
+    answer:
+      "Visit our Contact page at asitsine.com/contact, email contact@asitsine.com, or message +91 63940 66626 to schedule a consultation.",
+  },
+];
+
 export default function HomePage() {
+  const faqSchema = getFaqSchema(HOME_FAQS);
   const productSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -79,6 +99,10 @@ export default function HomePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
       {/* Hero Section */}
@@ -259,6 +283,21 @@ export default function HomePage() {
               </article>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* AEO / GEO FAQ Section */}
+      <section className="pb-20 sm:pb-24">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-10">
+            <p className="text-xs font-bold uppercase tracking-widest text-cyan-600 dark:text-cyan-400">
+              Quick Answers
+            </p>
+            <h2 className="mt-2 text-2xl font-extrabold text-slate-950 dark:text-white sm:text-3xl">
+              Frequently Asked Questions
+            </h2>
+          </div>
+          <HotelOsFaq items={HOME_FAQS} />
         </div>
       </section>
 
