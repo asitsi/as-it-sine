@@ -6,18 +6,10 @@ import { HotelOsFaq } from "@/components/HotelOsFaq";
 import { createPageMetadata, getFaqSchema, SITE_URL } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "As-it sine | Websites, Mobile Apps, SaaS & Autonomous AI Agents",
+  title: "Websites, Mobile Apps, SaaS & AI Agents",
   description:
     "As-it sine engineers custom websites, mobile apps, scalable SaaS platforms, and autonomous AI agents. Discover our newly launched HotelOS onboarding platform.",
   path: "/",
-  keywords: [
-    "As-it sine",
-    "AI agent development",
-    "SaaS development company",
-    "mobile app agency",
-    "website design and development",
-    "HotelOS",
-  ],
 });
 
 const SERVICES = [
@@ -118,9 +110,9 @@ export default function HomePage() {
                 <span>As-it sine Software Studio • Now Shipping HotelOS</span>
               </div>
 
-              <h1 className="text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-6xl lg:text-[3.75rem] lg:leading-[1.08]">
-                Software Engineered in{" "}
-                <span className="sine-gradient-text">Harmonic Precision.</span>
+              <h1 className="text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-6xl lg:text-[3.5rem] lg:leading-[1.08]">
+                Websites, Mobile Apps, SaaS &amp; AI Agents{" "}
+                <span className="sine-gradient-text">Engineered with Precision.</span>
               </h1>
 
               <p className="max-w-2xl text-lg leading-relaxed text-slate-600 dark:text-slate-300 sm:text-xl">

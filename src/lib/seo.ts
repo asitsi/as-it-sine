@@ -17,39 +17,28 @@ interface PageSeoOptions {
   title: string;
   description: string;
   path: string;
-  keywords?: string[];
   ogImagePath?: string;
+  noIndex?: boolean;
 }
 
 export function createPageMetadata({
   title,
   description,
   path,
-  keywords = [],
   ogImagePath = "/opengraph-image",
+  noIndex = false,
 }: PageSeoOptions): Metadata {
   const url = `${SITE_URL}${path}`;
-  const defaultKeywords = [
-    "As-it sine",
-    "software development company",
-    "website development",
-    "mobile app development",
-    "SaaS engineering",
-    "AI agents",
-    "autonomous AI workflows",
-    "Next.js agency",
-    "Hotel Onboarding SaaS",
-  ];
 
   return {
     title,
     description,
-    keywords: Array.from(new Set([...defaultKeywords, ...keywords])),
+    ...(noIndex ? { robots: { index: false, follow: true } } : {}),
     alternates: {
       canonical: url,
     },
     openGraph: {
-      title: `${title} | ${COMPANY_NAME}`,
+      title,
       description,
       url,
       siteName: COMPANY_NAME,
@@ -66,7 +55,7 @@ export function createPageMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | ${COMPANY_NAME}`,
+      title,
       description,
       images: [`${SITE_URL}${ogImagePath}`],
     },
@@ -78,10 +67,26 @@ export function getOrganizationSchema() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: COMPANY_NAME,
+    legalName: LEGAL_ENTITY_NAME,
     url: SITE_URL,
     logo: `${SITE_URL}/logo.png`,
     description: COMPANY_DESCRIPTION,
     email: CONTACT_EMAIL,
+    telephone: CONTACT_PHONE,
+    foundingDate: "2026-11-18",
+    founder: {
+      "@type": "Person",
+      name: "Asit Singh",
+    },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Flat-1503, Megapolish Mystic, Phase 3, Hinjawadi",
+      addressLocality: "Pune",
+      addressRegion: "Maharashtra",
+      postalCode: "411057",
+      addressCountry: "IN",
+    },
+    areaServed: "Worldwide",
     sameAs: [
       "https://github.com/as-it-sine",
       "https://linkedin.com/company/as-it-sine",

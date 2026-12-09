@@ -5,19 +5,11 @@ import { HotelOsFaq } from "@/components/HotelOsFaq";
 import { createPageMetadata, getBreadcrumbSchema, SITE_URL } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "As-it sine HotelOS — 24/7 WhatsApp AI Concierge & Direct Booking Engine",
+  title: "HotelOS: WhatsApp AI Concierge for Hotels",
   description:
     "Turn every WhatsApp message into a direct commission-free hotel booking, room service order, and 5-star review. Syncs with eZee, STAAH, Goibibo & MakeMyTrip.",
   path: "/hotel-os",
   ogImagePath: "/hotel-os/opengraph-image",
-  keywords: [
-    "WhatsApp AI Concierge for Hotels",
-    "Direct Hotel Booking Engine",
-    "HotelOS As-it sine",
-    "In-room QR food ordering",
-    "Hotel Pre-Check-In KYC WhatsApp",
-    "eZee STAAH WhatsApp sync",
-  ],
 });
 
 const TRUST_BAR = [

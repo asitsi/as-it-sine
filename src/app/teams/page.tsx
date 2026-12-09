@@ -3,11 +3,10 @@ import { SineWaveBackdrop } from "@/components/SineWaveBackdrop";
 import { createPageMetadata, getBreadcrumbSchema } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Our Teams — Engineering, AI & Design Pods at As-it sine",
+  title: "Engineering, AI & Design Teams",
   description:
     "Meet the specialized engineering pods at As-it sine across Web Platforms, Mobile Apps, Cloud SaaS, Autonomous AI Agents, and Product Design.",
   path: "/teams",
-  keywords: ["As-it sine team", "AI engineers", "SaaS architects", "mobile developers"],
 });
 
 const TEAM_PODS = [
@@ -67,11 +66,26 @@ export default function TeamsPage() {
     { name: "Teams", path: "/teams" },
   ]);
 
+  const personSchema = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Asit Singh",
+    jobTitle: "Founder & Chief Systems Architect",
+    worksFor: {
+      "@type": "Organization",
+      name: "As-it sine",
+    },
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
       />
 
       {/* Hero */}
@@ -82,8 +96,8 @@ export default function TeamsPage() {
             People & Pods
           </span>
           <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-5xl lg:text-6xl">
-            Specialized Pods.{" "}
-            <span className="sine-gradient-text">Unified Execution.</span>
+            Web, Mobile, SaaS &amp;{" "}
+            <span className="sine-gradient-text">AI Agent Engineering Teams.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
             At As-it sine, cross-functional engineering pods combine design, frontend,

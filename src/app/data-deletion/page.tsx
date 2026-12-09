@@ -10,15 +10,10 @@ import {
 } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Data Deletion Instructions — As-it sine & HotelOS",
+  title: "Data Deletion Instructions",
   description:
-    "Step-by-step instructions for hotel admins and WhatsApp end-users to request deletion of WABA tokens, uploaded RAG files, and chat logs from As-it sine HotelOS.",
+    "Step-by-step instructions to request deletion of WABA tokens, RAG files, and chat logs from As-it sine HotelOS.",
   path: "/data-deletion",
-  keywords: [
-    "As-it sine data deletion",
-    "HotelOS data deletion",
-    "WhatsApp data deletion request",
-  ],
 });
 
 const DELETION_STEPS = [

@@ -3,11 +3,10 @@ import { SineWaveBackdrop } from "@/components/SineWaveBackdrop";
 import { CONTACT_EMAIL, createPageMetadata, getBreadcrumbSchema } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Privacy Policy — As-it sine Data Protection & Security",
+  title: "Privacy Policy",
   description:
     "Read the As-it sine Privacy Policy covering our websites, mobile apps, SaaS platforms, autonomous AI agents, and HotelOS onboarding services.",
   path: "/privacy-policy",
-  keywords: ["As-it sine privacy policy", "data protection", "AI data privacy", "SaaS security"],
 });
 
 const SECTIONS = [

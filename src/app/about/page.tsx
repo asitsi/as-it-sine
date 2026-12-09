@@ -3,11 +3,10 @@ import { SineWaveBackdrop } from "@/components/SineWaveBackdrop";
 import { createPageMetadata, getBreadcrumbSchema } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "About As-it sine — Our Story, Mission & Engineering Philosophy",
+  title: "About Our Software & AI Studio",
   description:
     "Learn how As-it sine combines harmonic design with deep engineering to build websites, mobile apps, SaaS products, and autonomous AI agents.",
   path: "/about",
-  keywords: ["About As-it sine", "software studio", "AI engineering company", "SaaS builders"],
 });
 
 const VALUES = [
@@ -58,8 +57,8 @@ export default function AboutPage() {
             About As-it sine
           </span>
           <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-5xl lg:text-6xl">
-            Where Clean Engineering Meets{" "}
-            <span className="sine-gradient-text">Autonomous Intelligence.</span>
+            About As-it sine:{" "}
+            <span className="sine-gradient-text">Software, SaaS &amp; AI Engineering.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
             As-it sine is a modern software technology company dedicated to building

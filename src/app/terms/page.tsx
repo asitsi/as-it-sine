@@ -10,11 +10,10 @@ import {
 } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Terms of Service — As-it sine & HotelOS",
+  title: "Terms of Service",
   description:
     "Terms of Service governing As-it sine software services, HotelOS SaaS, and WhatsApp Business API automation.",
   path: "/terms",
-  keywords: ["As-it sine terms of service", "HotelOS terms", "WhatsApp automation terms"],
 });
 
 const TERMS_SECTIONS = [

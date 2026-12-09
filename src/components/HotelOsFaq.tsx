@@ -36,11 +36,13 @@ export function HotelOsFaq({ items }: { items: FaqItem[] }) {
                 +
               </span>
             </button>
-            {isOpen && (
-              <div className="border-t border-slate-100 dark:border-slate-800/80 px-6 py-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                {item.answer}
-              </div>
-            )}
+            <div
+              className={`border-t border-slate-100 dark:border-slate-800/80 px-6 py-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300 ${
+                isOpen ? "block" : "hidden"
+              }`}
+            >
+              {item.answer}
+            </div>
           </div>
         );
       })}

@@ -4,17 +4,10 @@ import { HotelOsFaq } from "@/components/HotelOsFaq";
 import { createPageMetadata, getBreadcrumbSchema, getFaqSchema, SITE_URL } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Services — Websites, Mobile Apps, SaaS & Autonomous AI Agents",
+  title: "Websites, Mobile Apps, SaaS & AI Agents Services",
   description:
     "Explore As-it sine software services: custom SEO websites, iOS & Android mobile apps, scalable multi-tenant SaaS platforms, and autonomous AI agents.",
   path: "/services",
-  keywords: [
-    "website development services",
-    "mobile app development",
-    "SaaS architecture",
-    "AI agent development",
-    "As-it sine services",
-  ],
 });
 
 const OFFERINGS = [
@@ -148,8 +141,8 @@ export default function ServicesPage() {
             Our Capabilities
           </span>
           <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-5xl lg:text-6xl">
-            Full-Spectrum Software,{" "}
-            <span className="sine-gradient-text">Built to Perform.</span>
+            Websites, Mobile Apps, SaaS &amp;{" "}
+            <span className="sine-gradient-text">AI Agent Services.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
             Whether you are launching an MVP or modernizing enterprise workflows with AI

@@ -9,7 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/teams", priority: 0.8, changeFrequency: "monthly" as const },
     { path: "/contact", priority: 0.8, changeFrequency: "monthly" as const },
     { path: "/hotel-os", priority: 0.95, changeFrequency: "weekly" as const },
-    { path: "/hotel/onboarding", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/privacy-policy", priority: 0.5, changeFrequency: "yearly" as const },
     { path: "/terms", priority: 0.5, changeFrequency: "yearly" as const },
     { path: "/data-deletion", priority: 0.5, changeFrequency: "yearly" as const },
