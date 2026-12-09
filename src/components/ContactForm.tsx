@@ -1,6 +1,9 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import Script from "next/script";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+
+const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
 
 const PROJECT_TYPES = [
   "Website / Web Platform",
@@ -19,9 +22,21 @@ export function ContactForm() {
   const [selectedType, setSelectedType] = useState(PROJECT_TYPES[0]);
   const [message, setMessage] = useState("");
   const [website, setWebsite] = useState(""); // Honeypot field
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const turnstileRef = useRef<HTMLDivElement | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!TURNSTILE_SITE_KEY) return;
+    (window as unknown as Record<string, unknown>).onTurnstileSuccess = (token: string) => {
+      setTurnstileToken(token);
+    };
+    (window as unknown as Record<string, unknown>).onTurnstileExpired = () => {
+      setTurnstileToken("");
+    };
+  }, []);
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -43,6 +58,10 @@ export function ContactForm() {
       setError("Please describe your project scope (at least 5 characters).");
       return;
     }
+    if (TURNSTILE_SITE_KEY && !turnstileToken) {
+      setError("Please complete the human verification challenge.");
+      return;
+    }
 
     setIsSubmitting(true);
     try {
@@ -56,6 +75,7 @@ export function ContactForm() {
           company: company.trim(),
           projectScope: trimmedMessage,
           website,
+          ...(turnstileToken ? { turnstileToken } : {}),
         }),
       });
 
@@ -233,6 +253,23 @@ export function ContactForm() {
           className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-900/70 px-4 py-3 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 outline-none transition-all resize-none"
         />
       </div>
+
+      {TURNSTILE_SITE_KEY && (
+        <>
+          <Script
+            src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+            strategy="afterInteractive"
+          />
+          <div
+            ref={turnstileRef}
+            className="cf-turnstile"
+            data-sitekey={TURNSTILE_SITE_KEY}
+            data-callback="onTurnstileSuccess"
+            data-expired-callback="onTurnstileExpired"
+            data-theme="auto"
+          />
+        </>
+      )}
 
       {error && (
         <div

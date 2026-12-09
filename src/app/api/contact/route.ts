@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 const BACKEND_BASE_URL = process.env.CONTACT_API_BASE_URL;
+const TURNSTILE_SECRET_KEY = process.env.TURNSTILE_SECRET_KEY;
 
 const ALLOWED_PROJECT_TYPES = new Set([
   "Website / Web Platform",
@@ -32,8 +33,9 @@ function isRateLimited(ip: string): boolean {
 export async function POST(req: NextRequest) {
   try {
     const clientIp =
-      req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
-      req.headers.get("x-real-ip") ||
+      req.headers.get("cf-connecting-ip")?.trim() ||
+      req.headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim() ||
+      req.headers.get("x-real-ip")?.trim() ||
       "unknown";
 
     if (isRateLimited(clientIp)) {
@@ -59,6 +61,40 @@ export async function POST(req: NextRequest) {
         { success: true, message: "Thank you for connecting with us! Our team will contact you soon." },
         { status: 201 }
       );
+    }
+
+    // Optional Cloudflare Turnstile verification when TURNSTILE_SECRET_KEY is configured
+    if (TURNSTILE_SECRET_KEY) {
+      const turnstileToken =
+        typeof body.turnstileToken === "string" ? body.turnstileToken.trim() : "";
+      if (!turnstileToken) {
+        return NextResponse.json(
+          { success: false, message: "Please complete the human verification challenge." },
+          { status: 400 }
+        );
+      }
+
+      const verifyRes = await fetch(
+        "https://challenges.cloudflare.com/turnstile/v0/siteverify",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/x-www-form-urlencoded" },
+          body: new URLSearchParams({
+            secret: TURNSTILE_SECRET_KEY,
+            response: turnstileToken,
+            ...(clientIp !== "unknown" ? { remoteip: clientIp } : {}),
+          }),
+        }
+      );
+      const verifyData = (await verifyRes.json().catch(() => null)) as {
+        success?: boolean;
+      } | null;
+      if (!verifyRes.ok || !verifyData?.success) {
+        return NextResponse.json(
+          { success: false, message: "Verification failed. Please try again." },
+          { status: 400 }
+        );
+      }
     }
 
     const rawProjectType = body.projectType;
