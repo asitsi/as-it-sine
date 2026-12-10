@@ -3,7 +3,10 @@
 import Script from "next/script";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 
-const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
+const TURNSTILE_SITE_KEY =
+  process.env.NODE_ENV === "production"
+    ? process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY
+    : undefined;
 
 const PROJECT_TYPES = [
   "Website / Web Platform",

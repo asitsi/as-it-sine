@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 
 const BACKEND_BASE_URL = process.env.CONTACT_API_BASE_URL;
-const TURNSTILE_SECRET_KEY = process.env.TURNSTILE_SECRET_KEY;
+const TURNSTILE_SECRET_KEY =
+  process.env.NODE_ENV === "production" ? process.env.TURNSTILE_SECRET_KEY : undefined;
 
 const ALLOWED_PROJECT_TYPES = new Set([
   "Website / Web Platform",
